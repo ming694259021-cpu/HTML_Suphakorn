@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: rgb(247, 255, 202);
+}
+
+header {
+    background: linear-gradient(to right, rgb(255, 205, 255), rgb(212, 52, 212));
+    padding: 30px 0;
+    text-align: center;
+}
+
+header h1 {
+    color: rebeccapurple;
+    font-size: 32px;
+}
+
+header a {
+    color: white;
+    
+}
+
+header p {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.hero {
+    color: rgb(170, 115, 221);
+    max-width: 1000px; 
+    width: 80%;
+    margin: 0 auto;
+    padding: 15px;
+
+}
+
+.container {
+    max-width: 1000px; 
+    width: 80%;
+    margin: 0 auto;
+
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+
+    margin-bottom: 20px;
+
+    border-radius: 10px;
+
+    box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.329);
+}
+
+pre {
+    background-color: darkgray;
+    border-left: 4px solid rgba(0, 0, 0, 0.219);
+
+    margin-top: 20px;
+}
+
+.note {
+    background-color: chartreuse;
+    color: blue;
+    border-left: 4px solid rgba(0, 0, 0, 0.219);
+    padding-left: 10px;
+}
+
+.note::before {
+    content: "I Love HTML";
+}
+
+.tab {
+    padding-left: 30px;
+}
+
+.line-space { line-height: 3.0;}
+
+footer {
+    text-align: right;
+    padding-bottom: 50px;
+}
